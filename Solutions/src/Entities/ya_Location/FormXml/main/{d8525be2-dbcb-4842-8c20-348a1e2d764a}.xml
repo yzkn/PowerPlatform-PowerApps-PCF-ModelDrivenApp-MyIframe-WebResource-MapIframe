@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{d8525be2-dbcb-4842-8c20-348a1e2d764a}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{96625c4d-2dd4-4903-a333-a0dd66d3d5b7}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{77353a65-0695-49c2-93f9-ccd670a1ac16}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{08abf0e2-d0fe-4fce-ada9-c25399da9d5d}">
+                        <labels>
+                          <label description="Name" languagecode="1041" />
+                        </labels>
+                        <control id="ya_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{bc755f42-9f0f-439c-8ec0-b9c23515e41e}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="URL" languagecode="1041" />
+                        </labels>
+                        <control id="ya_url" classid="{71716B6C-711E-476C-8AB8-5D11542BFB47}" datafieldname="ya_url" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9f06ad8b-2352-4e05-9559-0f899ff57261}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Width" languagecode="1041" />
+                        </labels>
+                        <control id="ya_width" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_width" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{234094d9-9182-4564-b005-c20a74d0cbbb}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Height" languagecode="1041" />
+                        </labels>
+                        <control id="ya_height" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_height" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{cde80485-1f25-4583-8596-ac76fe8c1ad9}" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_3" id="c9958ff9-3d37-4257-8341-87d92901e55d" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="Map" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell showlabel="false" locklevel="0" id="{c1c37dbd-cbbb-4dc2-ba96-59455758fed8}">
+                        <labels>
+                          <label description="" languagecode="1041" />
+                        </labels>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{cba9862d-636f-45f8-8f5f-5f9ae375759a}" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="URL" languagecode="1041" />
+                        </labels>
+                        <control id="ya_url" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="ya_url" uniqueid="{8c547caa-c6f7-4c1c-9a21-9c2d9c822420}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{98daa210-b928-4c37-8147-f6522117ade9}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{30841020-bde8-4219-b913-7a7ae861c441}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{8d28169c-35c3-4024-adc7-35622b9c6210}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{79c7276a-0649-4f84-843c-0006fc511c77}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{c999028a-3978-42f0-8d68-fa1c6cafd8ec}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{8999dad2-5bb0-4597-bc15-185b0b198438}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{b34c5a7a-f7c4-40e4-8a35-9eb0d5f7f152}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{1ec90072-a79e-4e9a-b634-7791270c50be}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{8c547caa-c6f7-4c1c-9a21-9c2d9c822420}">
+          <customControl id="{71716B6C-711E-476C-8AB8-5D11542BFB47}">
+            <parameters>
+              <datafieldname>ya_url</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="ya_YA.MyIframe">
+            <parameters>
+              <urlValue type="SingleLine.URL">ya_url</urlValue>
+              <frameWidthValue type="Whole.None">ya_width</frameWidthValue>
+              <frameHeightValue type="Whole.None">ya_height</frameHeightValue>
+              <allowedDomains type="SingleLine.Text" static="true">maps.gsi.go.jp</allowedDomains>
+              <frameTitle type="SingleLine.Text">ya_name</frameTitle>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="ya_YA.MyIframe">
+            <parameters>
+              <urlValue type="SingleLine.URL">ya_url</urlValue>
+              <frameWidthValue type="Whole.None">ya_width</frameWidthValue>
+              <frameHeightValue type="Whole.None">ya_height</frameHeightValue>
+              <allowedDomains type="SingleLine.Text" static="true">maps.gsi.go.jp</allowedDomains>
+              <frameTitle type="SingleLine.Text">ya_name</frameTitle>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="ya_YA.MyIframe">
+            <parameters>
+              <urlValue type="SingleLine.URL">ya_url</urlValue>
+              <frameWidthValue type="Whole.None">ya_width</frameWidthValue>
+              <frameHeightValue type="Whole.None">ya_height</frameHeightValue>
+              <allowedDomains type="SingleLine.Text" static="true">maps.gsi.go.jp</allowedDomains>
+              <frameTitle type="SingleLine.Text">ya_name</frameTitle>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
