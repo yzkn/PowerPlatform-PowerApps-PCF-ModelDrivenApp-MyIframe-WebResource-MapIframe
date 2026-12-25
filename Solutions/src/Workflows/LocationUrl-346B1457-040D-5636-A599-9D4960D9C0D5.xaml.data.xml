@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{346b1457-040d-5636-a599-9d4960d9c0d5}" Name="URL の確認" Description="URL が https://maps.gsi.go.jp/ で始まる値かどうかを確認する" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/LocationUrl-346B1457-040D-5636-A599-9D4960D9C0D5.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>2</Category>
+  <Mode>1</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>0</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <RunAs>1</RunAs>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>2</ProcessTriggerScope>
+  <PrimaryEntity>ya_Location</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1041" description="URL の確認" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description languagecode="1041" description="URL が https://maps.gsi.go.jp/ で始まる値かどうかを確認する" />
+  </Descriptions>
+</Workflow>
